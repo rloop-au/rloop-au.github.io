@@ -56,7 +56,7 @@ You don't need specialist tools to do this. If you have a dependency board, you 
 
 ## Next
 
-This is the first in a short series on the network behind the organisation. Next, we'll look at what happens when one part of that network becomes the constraint.
+This is the first in a short series on the network behind the organisation. Next, [we’ll look at how teams responded when they saw their own dependency data](/insights/when-the-network-talks-back).
 
 ## References
 
