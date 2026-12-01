@@ -5,7 +5,7 @@ export const site = {
   url: 'https://www.recursiveloop.com.au',
   email: 'info@recursiveloop.com.au',
   location: 'Adelaide, South Australia',
-  analyticsId: 'G-6SB1NT3BG4',
+  analyticsId: 'G-0B8XHVNL7S',
   /** Formspree form id. Create a form at https://formspree.io and paste its id here. */
   formspreeId: 'mppzjpnw',
   /** Buttondown username. Create a newsletter at https://buttondown.com and paste the username here. */
