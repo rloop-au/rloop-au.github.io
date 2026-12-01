@@ -20,7 +20,7 @@ const fmt = (d: Date) => d.toLocaleDateString('en-AU', { day: 'numeric', month: 
       </div>
     </header>
     <div class="wrap">
-      <img class="lead" src={post.data.image} alt="" />
+      {post.data.showLeadImage && <img class="lead" src={post.data.image} alt="" />}
       <div class="article">
         <Content />
       </div>

@@ -8,6 +8,7 @@ const insights = defineCollection({
     description: z.string(),
     pubDate: z.coerce.date(),
     image: z.string(),
+    showLeadImage: z.boolean().default(true),
     author: z.string().default('Michael Fagan'),
   }),
 });
