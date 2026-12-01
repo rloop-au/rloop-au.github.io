@@ -37,14 +37,17 @@ const ogImage = new URL(image, site.url);
     <meta property="og:image" content={ogImage} />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:site" content="@mick_fagan" />
+    <script is:inline>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+    </script>
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-5B45H95Z"></script>
     {site.analyticsId && (
       <>
         <script async src={`https://www.googletagmanager.com/gtag/js?id=${site.analyticsId}`}></script>
         <script is:inline define:vars={{ id: site.analyticsId }}>
-          window.dataLayer = window.dataLayer || [];
-          function gtag(){dataLayer.push(arguments);}
-          gtag('js', new Date());
-          gtag('config', id);
+          window.gtag('config', id);
         </script>
       </>
     )}
