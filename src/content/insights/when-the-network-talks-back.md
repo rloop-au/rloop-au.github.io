@@ -2,8 +2,7 @@
 title: "When the Network Talks Back"
 description: "What happens when teams see their own dependency data? Two teams turn the same network map into different choices about priorities, capability and resilience."
 pubDate: 2026-12-02
-image: "/images/tornado_anonymised.png"
-showLeadImage: false
+image: "/images/shibuya-crossing-vitalina.jpg"
 ---
 
 > The map becomes useful when the people in it decide what to change.
@@ -69,3 +68,5 @@ The map makes the pattern visible. The conversation gives people room to act on 
 Ofem, B., Floyd, T. M., & Borgatti, S. P. (2012). [Social networks and organizations](https://doi.org/10.1002/9781118325513.ch6). In D. D. Caulkins & A. T. Jordan (Eds.), *A companion to organizational anthropology* (pp. 147–166). Wiley-Blackwell.
 
 Liberating Structures. (n.d.). [What, So What, Now What (W3)](https://www.liberatingstructures.com/what-so-what-now-what).
+
+Photo: [vitalina / Pexels](https://www.pexels.com/photo/people-crossing-a-street-3800103/), used under the [Pexels License](https://www.pexels.com/license/).
