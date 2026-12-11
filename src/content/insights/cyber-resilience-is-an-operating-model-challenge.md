@@ -2,7 +2,7 @@
 title: "Cyber resilience is an operating model challenge"
 description: "Cyber resilience depends on more than specialist skills. Understanding dependencies, decision-making and how changes reach production is essential to responding quickly and safely."
 pubDate: 2026-12-11
-image: "/images/shibuya-crossing-vitalina.jpg"
+image: "/images/5c85c7d7-eb36-40de-9334-6d7ec9fd5fba.png"
 showLeadImage: true
 author: "Michael Fagan"
 ---
@@ -30,4 +30,4 @@ When an emergency occurs, a swift and safe response should be an established org
 - [The Guardian, 10 December 2026: Tony Burke warns of a new era of cyberattacks](https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day)
 - [NAB 2026 AGM transcript](https://stockanalysis.com/quote/asx/NAB/transcripts/795129-agm-2026/)
 
-Photo: [vitalina / Pexels](https://www.pexels.com/photo/people-crossing-a-street-3800103/), used under the [Pexels License](https://www.pexels.com/license/).
+Illustration: selected major ASX-listed companies. Inclusion does not imply that a company has experienced a cyberattack or data breach.
