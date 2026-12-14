@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" font-family="Poppins, Helvetica Neue, Helvetica, Arial, sans-serif">
+  <rect width="1200" height="630" fill="#ffffff"/>
+  <text x="140" y="52" font-size="30" font-weight="600" fill="#1e1d1b">What learning first is worth</text>
+  <text x="140" y="86" font-size="19" fill="#6a665f">Four weeks of learning, $100k a week of delay. Illustrative arithmetic, $m expected value.</text>
+  <rect x="927.3" y="110" width="192.7" height="420" fill="#f3f2ef"/>
+  <text x="1023" y="200" font-size="17" fill="#6a665f" text-anchor="middle">Commit and</text>
+  <text x="1023" y="222" font-size="17" fill="#6a665f" text-anchor="middle">learn as you go</text>
+  <g stroke="#e3e0da" stroke-width="1">
+    <line x1="140" y1="156.7" x2="1120" y2="156.7"/>
+    <line x1="140" y1="250" x2="1120" y2="250"/>
+    <line x1="140" y1="343.3" x2="1120" y2="343.3"/>
+    <line x1="140" y1="530" x2="1120" y2="530"/>
+  </g>
+  <line x1="140" y1="436.7" x2="1120" y2="436.7" stroke="#1e1d1b" stroke-width="2"/>
+  <g font-size="17" fill="#6a665f" text-anchor="end">
+    <text x="124" y="162">1.5</text>
+    <text x="124" y="256">1.0</text>
+    <text x="124" y="349">0.5</text>
+    <text x="124" y="443">0</text>
+    <text x="124" y="536">−0.5</text>
+  </g>
+  <g font-size="17" fill="#6a665f" text-anchor="middle">
+    <text x="140" y="562">40%</text>
+    <text x="303.3" y="562">50%</text>
+    <text x="466.7" y="562">60%</text>
+    <text x="630" y="562">70%</text>
+    <text x="793.3" y="562">80%</text>
+    <text x="956.7" y="562">90%</text>
+    <text x="1120" y="562">100%</text>
+    <text x="630" y="600" fill="#1e1d1b">Confidence the build works</text>
+  </g>
+  <line x1="140" y1="130.5" x2="1120" y2="511.3" stroke="#a8262f" stroke-width="4"/>
+  <line x1="927.3" y1="110" x2="927.3" y2="530" stroke="#a8262f" stroke-width="2" stroke-dasharray="6 6"/>
+  <g fill="#a8262f">
+    <circle cx="303.3" cy="194" r="8"/>
+    <circle cx="793.3" cy="384.4" r="8"/>
+    <circle cx="956.7" cy="447.9" r="8"/>
+  </g>
+  <g font-size="19" fill="#1e1d1b">
+    <text x="320" y="186">$1.3m at 50%</text>
+    <text x="778" y="420" text-anchor="end">$0.28m at 80%</text>
+    <text x="900" y="482" text-anchor="end">−$0.06m at 90%</text>
+    <text x="915" y="232" text-anchor="end" fill="#a8262f">Crossover ≈ 88%</text>
+  </g>
+</svg>
