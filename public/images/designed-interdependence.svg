@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" font-family="Poppins, Helvetica Neue, Helvetica, Arial, sans-serif">
+  <rect width="1200" height="630" fill="#ffffff"/>
+  <text x="110" y="80" font-size="30" font-weight="600" fill="#1e1d1b">From dependence to designed interdependence</text>
+  <text x="110" y="114" font-size="19" fill="#6a665f">After Covey's maturity continuum, applied to teams.</text>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1e1d1b"/></marker>
+    <marker id="r" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#a8262f"/></marker>
+  </defs>
+  <!-- Stage 1: dependence -->
+  <text x="110" y="190" font-size="24" font-weight="600" fill="#1e1d1b">Dependence</text>
+  <text x="110" y="220" font-size="18" fill="#6a665f">"You do it." One team waits.</text>
+  <circle cx="160" cy="330" r="40" fill="#a8a6a0"/>
+  <circle cx="330" cy="330" r="40" fill="#1e1d1b"/>
+  <line x1="202" y1="330" x2="284" y2="330" stroke="#a8262f" stroke-width="4" marker-end="url(#r)"/>
+  <g fill="#a8262f"><rect x="226" y="372" width="12" height="12"/><rect x="242" y="372" width="12" height="12"/><rect x="258" y="372" width="12" height="12"/></g>
+  <text x="245" y="410" font-size="16" fill="#a8262f" text-anchor="middle">queue</text>
+  <!-- Stage 2: independence -->
+  <text x="480" y="190" font-size="24" font-weight="600" fill="#1e1d1b">Independence</text>
+  <text x="480" y="220" font-size="18" fill="#6a665f">"I can do it." Capability inside.</text>
+  <circle cx="600" cy="330" r="62" fill="none" stroke="#1e1d1b" stroke-width="3"/>
+  <circle cx="580" cy="320" r="22" fill="#a8a6a0"/>
+  <circle cx="625" cy="345" r="16" fill="#1e1d1b"/>
+  <!-- Stage 3: interdependence -->
+  <text x="850" y="190" font-size="24" font-weight="600" fill="#1e1d1b">Interdependence</text>
+  <text x="850" y="220" font-size="18" fill="#6a665f">"We can do it." By design.</text>
+  <circle cx="880" cy="330" r="40" fill="#a8a6a0"/>
+  <circle cx="1070" cy="330" r="40" fill="#1e1d1b"/>
+  <path d="M922,312 Q975,270 1026,312" fill="none" stroke="#1e1d1b" stroke-width="3" marker-end="url(#a)"/>
+  <path d="M1028,348 Q975,390 924,348" fill="none" stroke="#1e1d1b" stroke-width="3" marker-end="url(#a)"/>
+  <!-- continuum arrow -->
+  <line x1="110" y1="480" x2="1090" y2="480" stroke="#e3e0da" stroke-width="2" marker-end="url(#a)"/>
+  <g font-size="17" fill="#6a665f">
+    <text x="420" y="512" text-anchor="middle">Remove · Enable</text>
+    <text x="800" y="512" text-anchor="middle">Embed · Standardise</text>
+  </g>
+  <text x="110" y="585" font-size="20" fill="#1e1d1b">Interdependence is capable teams choosing to combine their efforts.</text>
+</svg>
