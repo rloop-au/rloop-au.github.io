@@ -9,7 +9,7 @@ author: "Michael Fagan"
 
 **Cyber resilience is as much an operating model challenge as it is a technology challenge.**
 
-[The Guardian's reporting on a new era of cyberattacks](https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day) highlights Cyber Security Minister Tony Burke's warning, which should prompt organisations to examine their ability to respond.
+[The Guardian's reporting on a new era of cyberattacks](https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day) highlights Home Affairs and Cyber Security Minister Tony Burke's warning, which should prompt organisations to examine their ability to respond.
 
 Meanwhile, at [NAB's 2026 AGM](https://stockanalysis.com/quote/asx/NAB/transcripts/795129-agm-2026/), chairman Philip Chronican questioned the depth of Australia's onshore IT skills when explaining the bank's use of offshore talent. We would challenge that assertion, but also ask a more fundamental question: **how effectively are organisations arranging the skills they already have?**
 

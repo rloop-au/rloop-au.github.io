@@ -8,7 +8,7 @@ showLeadImage: false
 
 > Before you ask whether a change helped, be clear about what it was meant to fix.
 
-Last week we argued that [cyber resilience is as much an operating model challenge as a technology one](/insights/cyber-resilience-is-an-operating-model-challenge). The prompt was Cyber Security Minister Tony Burke's [warning of a new era of cyberattacks](https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day), arriving alongside a public debate about whether Australia has enough onshore IT skills. Our view was that the more useful question is how well organisations arrange the skills they already have, so they can make changes quickly and safely every day, not only when something goes wrong.
+Last week we argued that [cyber resilience is as much an operating model challenge as a technology one](/insights/cyber-resilience-is-an-operating-model-challenge). The prompt was Home Affairs and Cyber Security Minister Tony Burke's [warning of a new era of cyberattacks](https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day), arriving alongside a public debate about whether Australia has enough onshore IT skills. Our view was that the more useful question is how well organisations arrange the skills they already have, so they can make changes quickly and safely every day, not only when something goes wrong.
 
 That question leads straight back to a team we met earlier in this series.
 
