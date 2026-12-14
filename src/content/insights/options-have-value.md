@@ -36,9 +36,15 @@ Matts and Maassen make a further point. Many commitments in organisations are em
 
 Financial options expire on a date written in the contract. Real options expire when circumstances change. The supplier fills its order book. The market window closes. The person who could have learned the skill is now fully committed elsewhere.
 
-Matts and Maassen point out that there isn't one last responsible moment for a decision. Each option has its own expiry, and the choices fall away one at a time. Wait for the very last one, and you've only one route left, with no room if it fails.
-
 So the question isn't only "when must we decide?" It's "which options are we about to lose, and is any of them worth keeping?"
+
+## The last responsible moment
+
+Agile and lean teams have a name for the timing question: the last responsible moment. Mary and Tom Poppendieck describe it as the point at which failing to decide removes an important alternative. Before it, deciding throws away information you'd have had for nothing. After it, not deciding is itself a decision.
+
+The idea has drawn fair criticism. Matts and Maassen point out that there isn't one last responsible moment but many. Each option has its own expiry, and the choices fall away one at a time. Wait for the very last one, and you've only one route left, with no room if it fails. Rebecca Wirfs-Brock prefers to aim for the *most* responsible moment, because the last one is hard to see coming.
+
+Reinertsen puts the same idea in economic terms: every decision has its best economic timing. What sets that timing is how the cost of delay behaves over time, and [that isn't the same for every decision](/insights/what-is-it-worth-to-know#not-every-delay-costs-the-same).
 
 ## Carry them like a hedge
 
@@ -101,3 +107,9 @@ Maassen, O., Matts, C., & Geary, C. (2013). *Commitment: Novel about managing pr
 Matts, C., & Maassen, O. (2007). ["Real options" underlie agile practices](https://www.infoq.com/articles/real-options-enhance-agility). InfoQ.
 
 Myers, S. C. (1977). Determinants of corporate borrowing. *Journal of Financial Economics*, 5(2), 147–175.
+
+Poppendieck, M., & Poppendieck, T. (2003). *Lean software development: An agile toolkit*. Addison-Wesley.
+
+Reinertsen, D. G. (2009). *The principles of product development flow: Second generation lean product development*. Celeritas Publishing.
+
+Wirfs-Brock, R. (2011, January 18). [Agile architecture myths #2: Architecture decisions should be made at the last responsible moment](https://wirfs-brock.com/blog/2011/01/18/agile-architecture-myths-2-architecture-decisions-should-be-made-at-the-last-responsible-moment). *The Responsible Designer*.

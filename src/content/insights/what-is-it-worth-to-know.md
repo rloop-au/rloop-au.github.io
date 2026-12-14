@@ -88,6 +88,29 @@ In *Did It Help?*, an unclear result left the team at about 60% confidence that 
 
 You don't need precise figures to see which way that leans. Rough ranges, honestly estimated, are usually enough to show whether learning more is worth it.
 
+## Not every delay costs the same
+
+The example assumed every week of delay costs the same $100k. That's one shape, and a common one, but decisions aren't all modelled the same way. The cost of delay is a curve over time, and its shape decides when a decision should be made. Black Swan Farming describes four common shapes:
+
+| Shape | How delay costs you | What it means for learning first |
+| --- | --- | --- |
+| **Steady** | Benefits last a long time and delay doesn't reduce the peak, so each week late costs about the same | The trade in this post: learning costs a predictable amount each week |
+| **Fixed date** | Almost nothing until the last date you can start, then the whole value is at risk | Learning before that date is nearly free. After it, waiting can cost everything |
+| **Short window** | Benefits peak and fade quickly, so each week late eats into a peak you can't recover | Delay is expensive from the start. Learn fast, or not at all |
+| **First-mover** | Benefits last, but being late lowers the peak permanently, for example when a competitor gets there first | A week late costs more than a week of benefits. You're weighing learning against a lasting loss |
+
+Take the fixed date. Same $3.0m build, same even odds of $8.0m, but now the return depends on meeting a fixed date, such as a regulatory change. The build takes 20 weeks, and the date is 26 weeks away.
+
+- **Commit now:** still $1.0m.
+- **Learn for four weeks first:** you still make the date, so the delay costs nothing. 0.5 × ($8.0m − $3.0m) = **$2.5m**. Learning is worth the full $1.5m of information.
+- **Learn for eight weeks first:** you miss the date. If the build works, it's now worth nothing, so you'd never build it. **$0**.
+
+*Illustrative figures.*
+
+Week six is the last responsible moment. Before it, waiting is almost free. After it, waiting costs everything.
+
+Same build, same odds, same information, but a different shape of delay, and the right timing changes completely. So the first question about any decision isn't "what does a week cost?" It's "what shape is the cost of delay?"
+
 ## Where the numbers come from
 
 Two inputs carry this calculation, and both need to be stated openly:
@@ -99,11 +122,13 @@ An uncertain estimate stated openly is more useful to a decision than a precise 
 
 ## Limits
 
-The example has two outcomes: the build works or it doesn't. Real returns are ranges, and the fuller version simulates them rather than multiplying two numbers. Cost of delay isn't always steady either. A missed market window or regulatory deadline can make it jump. And the calculation doesn't know your appetite for risk. It's an aid to judgement, not a replacement for it.
+The example has two outcomes: the build works or it doesn't. Real returns are ranges, and the fuller version simulates them rather than multiplying two numbers. Cost of delay isn't always steady, as the shapes above show, and real shapes are rarely as clean as these four. And the calculation doesn't know your appetite for risk. It's an aid to judgement, not a replacement for it.
 
 We'll set out the full calculation, including inconclusive tests and ranges of outcomes, in a later post.
 
 ## References
+
+Black Swan Farming. (n.d.). [Urgency profiles](https://blackswanfarming.com/urgency-profiles/).
 
 Hubbard, D. W. (2014). *How to measure anything: Finding the value of intangibles in business* (3rd ed.). Wiley.
 
